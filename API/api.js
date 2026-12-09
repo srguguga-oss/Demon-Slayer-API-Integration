@@ -21,6 +21,7 @@ procura.addEventListener("click", () => {
                 slayerGender.innerText = personagem.gender;
                 slayerRace.innerText = personagem.race;
                 slayerId.innerText = `Id do personagem: ${personagem.id}`;
+                aviso.innerText = "";
             } else {
                 demonSlayer.src = "";
                 slayerName.innerText = "";
@@ -32,7 +33,7 @@ procura.addEventListener("click", () => {
             }
         })
 
-        .catch((erro) => {
+        .catch((err) => {
             aviso.innerText = "Erro ao buscar os dados da API!";
     });
 
